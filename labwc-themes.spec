@@ -1,5 +1,5 @@
 Name:           labwc-themes
-Version:        0.1.0
+Version:        0.2.0
 Release:        1
 Summary:        Server-Side Decoration themes for labwc
 License:        CC-BY-SA-4.0
